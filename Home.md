@@ -1,1 +1,1 @@
-Cherche un adversaire disponible de niveau équivalent (si il ne trouve pas, il le met avec un joueur qui recherche également un adversaire) -> timeout = 2minutes max (API REST)
+Cherche un adversaire disponible de niveau équivalent (si il ne trouve pas, il le met avec un joueur qui recherche également un adversaire) -> timeout = 2minutes max -> bascule vers l'IA (API REST)

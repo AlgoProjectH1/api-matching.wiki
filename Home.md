@@ -1,0 +1,1 @@
+Cherche un adversaire disponible de niveau équivalent (si il ne trouve pas, il le met avec un joueur qui recherche également un adversaire) -> timeout = 5minutes max
